@@ -1,0 +1,75 @@
+{
+  "expo": {
+    "name": "Taja",
+    "slug": "taja-mobile",
+    "scheme": "com.taja.mobile",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/taja_icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/taja_icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f3f4f6"
+    },
+    "assetBundlePatterns": [
+      "assets/**/*"
+    ],
+    "experiments": {
+      "tsconfigPaths": true
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.taja.mobile"
+    },
+    "android": {
+      "package": "com.taja.mobile",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/taja_icon.png",
+        "backgroundColor": "#f3f4f6"
+      },
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/taja_icon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d4a171ca-4d95-4471-b240-6e0c8d509108"
+      }
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/taja_icon.png",
+          "backgroundColor": "#f3f4f6",
+          "resizeMode": "contain"
+        }
+      ],
+      "expo-web-browser",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Taja uses your location to show your area on the home screen and improve delivery estimates."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Taja needs access to your photos so you can set a profile picture.",
+          "cameraPermission": "Taja can use the camera to take a profile photo."
+        }
+      ]
+    ],
+    "owner": "bldlne"
+  }
+}
